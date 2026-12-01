@@ -17,9 +17,9 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title,
-    site: '@gokul_i',
+    site: '@gokulkrishh',
     description,
-    creator: '@gokul_i',
+    creator: '@gokulkrishh',
     images: [
       {
         type: 'image/jpeg',
