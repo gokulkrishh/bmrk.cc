@@ -15,7 +15,7 @@ export const urls = {
   app: `${protocol}app.${home}`,
   api: `${protocol}app.${home}/api`,
   nonAppApi: `${protocol}${home}/api`,
-  twitter: 'https://twitter.com/gokul_i',
+  twitter: 'https://x.com/gokulkrishh',
   github: 'https://github.com/gokulkrishh/bmrk.cc',
   extensions: {
     chrome:
